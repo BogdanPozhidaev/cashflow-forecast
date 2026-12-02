@@ -1,0 +1,3 @@
+type;id;date;amount_minor;client;invoice_id;due_date
+invoice;inv-1;2026-12-01;18000000;Атлас;;2026-12-03
+expense;salary;2026-12-04;40000000;;;
